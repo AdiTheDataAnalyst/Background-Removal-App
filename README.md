@@ -12,10 +12,6 @@ A polished local background-removal workspace built with Streamlit, Pillow and r
 
 ## Screenshots
 
-Background removal on a color-detection image:
-
-![PixelCut Studio removing the background from a color-detection image](assets/pixelcut-studio-color-detection.png)
-
 Original image and transparent result:
 
 ![Original portrait beside its transparent background-removal result](assets/pixelcut-studio-transparent-result.png)
