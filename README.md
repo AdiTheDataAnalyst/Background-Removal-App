@@ -10,6 +10,16 @@ A polished local background-removal workspace built with Streamlit, Pillow and r
 - Edge smoothing and optional soft shadow
 - Resolution control and progress feedback
 
+## Screenshots
+
+Background removal on a color-detection image:
+
+![PixelCut Studio removing the background from a color-detection image](assets/pixelcut-studio-color-detection.png)
+
+Original image and transparent result:
+
+![Original portrait beside its transparent background-removal result](assets/pixelcut-studio-transparent-result.png)
+
 ## Run in VS Code (Windows)
 
 1. Extract this ZIP and open the `PixelCut_Studio` folder in VS Code.
