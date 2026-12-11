@@ -6,30 +6,29 @@ from rembg import remove, new_session
 
 st.set_page_config(page_title="PixelCut Studio", page_icon="✂️", layout="wide", initial_sidebar_state="expanded")
 
-st.markdown("""
+theme_css = """
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
-:root { --ink:#172033; --muted:#748096; --accent:#7457ff; --line:#e9eaf2; }
 html, body, [class*="css"] { font-family:'DM Sans',sans-serif; }
-.stApp { background: radial-gradient(ellipse at 85% 0%, #eeeaff 0%, transparent 34%), #f7f8fc; color:var(--ink); }
 .block-container { padding-top:2rem; max-width:1440px; }
 h1,h2,h3 { font-family:'Space Grotesk',sans-serif !important; letter-spacing:-.04em; }
 .hero { padding:28px 32px; border-radius:24px; color:white; background:linear-gradient(115deg,#211b46,#4431a7 60%,#866aff); box-shadow:0 18px 50px #4634a526; margin-bottom:22px; }
 .hero small { color:#d5ceff; letter-spacing:.14em; font-weight:700; text-transform:uppercase; }
 .hero h1 { color:white; font-size:2.55rem; margin:.3rem 0; }
 .hero p { color:#e5e1ff; margin:0; max-width:680px; }
-.panel { background:white; border:1px solid var(--line); border-radius:18px; padding:18px 20px; box-shadow:0 8px 28px #28304b08; }
-.metric { background:white; border:1px solid var(--line); border-radius:16px; padding:14px 16px; }
+.panel { border:1px solid rgba(127,127,127,.3); border-radius:18px; padding:18px 20px; }
+.metric { border:1px solid rgba(127,127,127,.3); border-radius:16px; padding:14px 16px; }
 .metric b { font-size:1.35rem; font-family:'Space Grotesk'; }
-.metric span { display:block; color:var(--muted); font-size:.8rem; margin-top:3px; }
-div[data-testid="stFileUploader"] { background:white; border:1px dashed #b8b1e8; border-radius:16px; padding:12px; }
+.metric span { display:block; opacity:.72; font-size:.8rem; margin-top:3px; }
+div[data-testid="stFileUploader"] { border:1px dashed #b8b1e8; border-radius:16px; padding:12px; }
 .stButton>button, .stDownloadButton>button { border-radius:12px; font-weight:700; min-height:2.8rem; }
 .stButton>button[kind="primary"] { background:linear-gradient(110deg,#6548ed,#8a6cff); border:0; }
-section[data-testid="stSidebar"] { background:#fff; border-right:1px solid var(--line); }
+section[data-testid="stSidebar"] { border-right:1px solid rgba(127,127,127,.3); }
 div[data-testid="stTabs"] button { font-weight:700; }
 footer {visibility:hidden;}
 </style>
-""", unsafe_allow_html=True)
+"""
+st.markdown(theme_css, unsafe_allow_html=True)
 
 st.markdown("""
 <div class="hero">
@@ -90,8 +89,8 @@ if not uploads:
     st.markdown("""
     <div class="panel" style="text-align:center;padding:42px 20px;margin-top:16px">
       <div style="font-size:42px">🪄</div><h3>Start with an image</h3>
-      <p style="color:#748096">Upload a portrait, product photo, pet, or any image with a subject.</p>
-      <p style="color:#9aa3b3;font-size:.82rem">PNG · JPG · JPEG · WEBP</p>
+      <p style="opacity:.78">Upload a portrait, product photo, pet, or any image with a subject.</p>
+      <p style="opacity:.62;font-size:.82rem">PNG · JPG · JPEG · WEBP</p>
     </div>""", unsafe_allow_html=True)
     st.stop()
 
